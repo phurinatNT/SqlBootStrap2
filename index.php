@@ -32,7 +32,7 @@
         <h1 class="text-center text-primary mb-4 display-4">ระบบจัดการข้อมูลนักศึกษา</h1>
         <div class="table-responsive">
             <table class="table table-striped table-hover table-bordered">
-                <thead class="table-dark">
+                <thead class="table-info">
                     <tr>
                         <th class="text-center">ลำดับที่</th>
                         <th class="text-center">รหัสนักศึกษา</th>
